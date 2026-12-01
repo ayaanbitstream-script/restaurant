@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "table_number": 101,
+    "seats": 2,
+    "type": "Silver",
+    "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 2,
+    "table_number": 102,
+    "seats": 4,
+    "type": "Silver",
+    "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 3,
+    "table_number": 103,
+    "seats": 6,
+    "type": "Silver",
+    "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 4,
+    "table_number": 201,
+    "seats": 2,
+    "type": "Gold",
+    "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 5,
+    "table_number": 202,
+    "seats": 4,
+    "type": "Gold",
+    "image": "https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 6,
+    "table_number": 203,
+    "seats": 6,
+    "type": "Gold",
+    "image": "https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 7,
+    "table_number": 301,
+    "seats": 4,
+    "type": "VIP",
+    "image": "https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 8,
+    "table_number": 302,
+    "seats": 6,
+    "type": "VIP",
+    "image": "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=900&q=80"
+  },
+  {
+    "id": 9,
+    "table_number": 303,
+    "seats": 8,
+    "type": "VIP",
+    "image": "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?auto=format&fit=crop&w=900&q=80"
+  }
+]
