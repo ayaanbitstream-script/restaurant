@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="110" alt="Saffron & Salt Logo" src="https://github.com/user-attachments/assets/3f8f5319-74a3-4025-8e09-337f47468342" />
+  <img width="128" height="128" alt="logo" src="https://github.com/user-attachments/assets/3391295e-23b5-4152-bde2-8306a2e511bf" />
 
   <h1>Saffron & Salt</h1>
   <h3>A modern restaurant ordering & table booking web application</h3>
